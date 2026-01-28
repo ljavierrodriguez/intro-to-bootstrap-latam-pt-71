@@ -1,0 +1,42 @@
+.blue {
+    background-color: blue;
+}
+
+.green {
+    background-color: green;
+}
+
+.blueviolet {
+    background-color: blueviolet;
+}
+
+.color1 {
+    background-color: brown;
+}
+
+.color2 {
+    background-color: bisque;
+}
+
+.color3 {
+    background-color: cadetblue;
+}
+
+.box {
+    width: 980px;
+    margin: auto;
+    display: flex;
+}
+
+.box1 {
+    width: 40px;
+    height: 40px;
+    background-color: red;
+}
+
+.box2 {
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+    background-color: blue;
+}
